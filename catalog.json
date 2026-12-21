@@ -1,0 +1,655 @@
+{
+  "name": "agent-skills-library",
+  "version": "1.0.0",
+  "total_skills": 25,
+  "categories": {
+    "ai-engineering": 4,
+    "code-quality": 4,
+    "debugging": 3,
+    "devops": 2,
+    "mobile-ui": 3,
+    "research": 3,
+    "security": 2,
+    "testing": 4
+  },
+  "skills": [
+    {
+      "name": "agent-guardrails-design",
+      "description": "Designs layered guardrails for an autonomous agent covering tool permissions, input and output checks, budgets, and human approval points.",
+      "category": "ai-engineering",
+      "version": "1.0.0",
+      "tags": [
+        "agents",
+        "safety",
+        "guardrails",
+        "permissions"
+      ],
+      "triggers": [
+        "design agent guardrails",
+        "agent safety controls",
+        "limit agent actions"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/ai-engineering/agent-guardrails-design/SKILL.md"
+    },
+    {
+      "name": "llm-output-verification",
+      "description": "Verifies LLM output for factual accuracy, format compliance, and internal consistency before it reaches users or downstream systems.",
+      "category": "ai-engineering",
+      "version": "1.0.0",
+      "tags": [
+        "verification",
+        "hallucination",
+        "validation",
+        "llm"
+      ],
+      "triggers": [
+        "verify this output",
+        "check for hallucinations",
+        "validate llm response"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/ai-engineering/llm-output-verification/SKILL.md"
+    },
+    {
+      "name": "prompt-evaluation",
+      "description": "Evaluates prompt variants against a fixed test set with scored criteria to pick the version that is measurably better, not just better sounding.",
+      "category": "ai-engineering",
+      "version": "1.0.0",
+      "tags": [
+        "prompting",
+        "evaluation",
+        "llm",
+        "testing"
+      ],
+      "triggers": [
+        "evaluate this prompt",
+        "compare prompt versions",
+        "prompt regression"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/ai-engineering/prompt-evaluation/SKILL.md"
+    },
+    {
+      "name": "rag-evaluation",
+      "description": "Measures retrieval and answer quality in a retrieval augmented generation system separately so failures are attributed to the right stage.",
+      "category": "ai-engineering",
+      "version": "1.0.0",
+      "tags": [
+        "rag",
+        "retrieval",
+        "evaluation",
+        "embeddings"
+      ],
+      "triggers": [
+        "evaluate my rag system",
+        "retrieval quality",
+        "rag benchmark"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/ai-engineering/rag-evaluation/SKILL.md"
+    },
+    {
+      "name": "code-review",
+      "description": "Review a diff for correctness, security, and maintainability when a change needs a thorough check before merging.",
+      "category": "code-quality",
+      "version": "1.0.0",
+      "tags": [
+        "code-review",
+        "quality",
+        "pull-requests"
+      ],
+      "triggers": [
+        "review this code",
+        "review my pull request",
+        "check this diff"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/code-quality/code-review/SKILL.md"
+    },
+    {
+      "name": "documentation",
+      "description": "Write or improve technical documentation such as READMEs and API references when users or maintainers need accurate guidance.",
+      "category": "code-quality",
+      "version": "1.0.0",
+      "tags": [
+        "documentation",
+        "readme",
+        "api-docs"
+      ],
+      "triggers": [
+        "write documentation",
+        "update the readme",
+        "document this api"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/code-quality/documentation/SKILL.md"
+    },
+    {
+      "name": "refactoring",
+      "description": "Refactor existing code to improve structure without changing behaviour when complexity is slowing down safe changes.",
+      "category": "code-quality",
+      "version": "1.0.0",
+      "tags": [
+        "refactoring",
+        "maintainability",
+        "clean-code"
+      ],
+      "triggers": [
+        "refactor this",
+        "clean up this code",
+        "simplify this function"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/code-quality/refactoring/SKILL.md"
+    },
+    {
+      "name": "static-analysis-triage",
+      "description": "Triage static analysis and linter findings to fix real defects first and suppress false positives with documented justification.",
+      "category": "code-quality",
+      "version": "1.0.0",
+      "tags": [
+        "static-analysis",
+        "linting",
+        "code-quality"
+      ],
+      "triggers": [
+        "triage linter warnings",
+        "static analysis findings",
+        "fix these warnings"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/code-quality/static-analysis-triage/SKILL.md"
+    },
+    {
+      "name": "log-analysis",
+      "description": "Analyse application logs to reconstruct an incident timeline and locate errors when behaviour in production is unclear.",
+      "category": "debugging",
+      "version": "1.0.0",
+      "tags": [
+        "debugging",
+        "logs",
+        "observability"
+      ],
+      "triggers": [
+        "analyse these logs",
+        "check the logs",
+        "what do the logs show"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/debugging/log-analysis/SKILL.md"
+    },
+    {
+      "name": "performance-profiling",
+      "description": "Profile a slow application to find the real bottleneck and verify improvements when latency or resource use is unacceptable.",
+      "category": "debugging",
+      "version": "1.0.0",
+      "tags": [
+        "debugging",
+        "performance",
+        "profiling"
+      ],
+      "triggers": [
+        "this is slow",
+        "profile the performance",
+        "find the bottleneck"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/debugging/performance-profiling/SKILL.md"
+    },
+    {
+      "name": "root-cause-analysis",
+      "description": "Find the root cause of a bug or incident through hypothesis driven investigation when symptoms alone do not reveal the fix.",
+      "category": "debugging",
+      "version": "1.0.0",
+      "tags": [
+        "debugging",
+        "root-cause",
+        "incidents"
+      ],
+      "triggers": [
+        "find the root cause",
+        "why is this happening",
+        "debug this bug"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/debugging/root-cause-analysis/SKILL.md"
+    },
+    {
+      "name": "ci-pipeline-diagnosis",
+      "description": "Diagnoses a failing CI pipeline by isolating whether the cause is code, configuration, environment, or flakiness.",
+      "category": "devops",
+      "version": "1.0.0",
+      "tags": [
+        "ci",
+        "pipelines",
+        "debugging",
+        "automation"
+      ],
+      "triggers": [
+        "ci is failing",
+        "pipeline broken",
+        "debug the build"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/devops/ci-pipeline-diagnosis/SKILL.md"
+    },
+    {
+      "name": "release-checklist",
+      "description": "Runs a structured pre-release checklist covering verification, rollout, monitoring, and rollback readiness for a software release.",
+      "category": "devops",
+      "version": "1.0.0",
+      "tags": [
+        "release",
+        "deployment",
+        "checklist",
+        "rollout"
+      ],
+      "triggers": [
+        "release checklist",
+        "ready to ship",
+        "pre-release checks"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/devops/release-checklist/SKILL.md"
+    },
+    {
+      "name": "accessibility-review",
+      "description": "Reviews an interface for accessibility barriers across visual, motor, auditory, and cognitive needs, with fixes ranked by impact.",
+      "category": "mobile-ui",
+      "version": "1.0.0",
+      "tags": [
+        "accessibility",
+        "a11y",
+        "inclusive-design",
+        "wcag"
+      ],
+      "triggers": [
+        "accessibility review",
+        "check a11y",
+        "is this screen accessible"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/mobile-ui/accessibility-review/SKILL.md"
+    },
+    {
+      "name": "design-system-audit",
+      "description": "Audits a product interface against its design system to find token drift, component duplication, and inconsistent patterns.",
+      "category": "mobile-ui",
+      "version": "1.0.0",
+      "tags": [
+        "design-system",
+        "audit",
+        "consistency",
+        "tokens"
+      ],
+      "triggers": [
+        "audit the design system",
+        "check ui consistency",
+        "find design drift"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/mobile-ui/design-system-audit/SKILL.md"
+    },
+    {
+      "name": "flutter-screen-design",
+      "description": "Designs a Flutter screen from requirements to widget structure, covering layout, states, theming, and responsive behaviour.",
+      "category": "mobile-ui",
+      "version": "1.0.0",
+      "tags": [
+        "flutter",
+        "ui-design",
+        "mobile",
+        "widgets"
+      ],
+      "triggers": [
+        "design a flutter screen",
+        "flutter layout",
+        "build this screen in flutter"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/mobile-ui/flutter-screen-design/SKILL.md"
+    },
+    {
+      "name": "experiment-design",
+      "description": "Designs a controlled experiment with defined variables, baselines, metrics, and analysis plan fixed before data collection.",
+      "category": "research",
+      "version": "1.0.0",
+      "tags": [
+        "experiment-design",
+        "methodology",
+        "statistics",
+        "evaluation"
+      ],
+      "triggers": [
+        "design an experiment",
+        "plan the evaluation",
+        "experimental setup"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/research/experiment-design/SKILL.md"
+    },
+    {
+      "name": "literature-search-strategy",
+      "description": "Builds a reproducible literature search strategy with defined scope, search strings, and screening criteria for a research question.",
+      "category": "research",
+      "version": "1.0.0",
+      "tags": [
+        "literature-review",
+        "search-strategy",
+        "research-methods"
+      ],
+      "triggers": [
+        "literature search",
+        "find related work",
+        "search strategy for review"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/research/literature-search-strategy/SKILL.md"
+    },
+    {
+      "name": "results-interpretation",
+      "description": "Interprets experimental results honestly, separating what the data shows from speculation and naming limitations and alternative explanations.",
+      "category": "research",
+      "version": "1.0.0",
+      "tags": [
+        "interpretation",
+        "analysis",
+        "reporting",
+        "statistics"
+      ],
+      "triggers": [
+        "interpret these results",
+        "what do the results mean",
+        "write up findings"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/research/results-interpretation/SKILL.md"
+    },
+    {
+      "name": "secrets-audit",
+      "description": "Audits a codebase and its history for exposed credentials described by pattern, and plans rotation and prevention without reproducing secret values.",
+      "category": "security",
+      "version": "1.0.0",
+      "tags": [
+        "secrets",
+        "credentials",
+        "audit",
+        "prevention"
+      ],
+      "triggers": [
+        "audit for secrets",
+        "leaked credentials",
+        "scan repo for keys"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/security/secrets-audit/SKILL.md"
+    },
+    {
+      "name": "vulnerability-triage",
+      "description": "Triages reported or scanner-found vulnerabilities by exploitability and exposure in context, producing a prioritised remediation order.",
+      "category": "security",
+      "version": "1.0.0",
+      "tags": [
+        "security",
+        "vulnerabilities",
+        "triage",
+        "remediation"
+      ],
+      "triggers": [
+        "triage vulnerabilities",
+        "prioritise security fixes",
+        "scanner results"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/security/vulnerability-triage/SKILL.md"
+    },
+    {
+      "name": "boundary-value-testing",
+      "description": "Design boundary and equivalence tests for inputs with ranges, limits, or thresholds when off by one and edge defects are likely.",
+      "category": "testing",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "boundaries",
+        "equivalence-partitioning"
+      ],
+      "triggers": [
+        "test the boundaries",
+        "check edge cases",
+        "off by one testing"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/testing/boundary-value-testing/SKILL.md"
+    },
+    {
+      "name": "flaky-test-diagnosis",
+      "description": "Diagnose an intermittently failing test to find its nondeterminism source and make it reliable without weakening its assertions.",
+      "category": "testing",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "flaky-tests",
+        "reliability"
+      ],
+      "triggers": [
+        "this test is flaky",
+        "intermittent test failure",
+        "test passes locally fails in CI"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/testing/flaky-test-diagnosis/SKILL.md"
+    },
+    {
+      "name": "regression-triage",
+      "description": "Triage a newly failing test or behaviour regression to find the introducing change and decide the safest fix or revert.",
+      "category": "testing",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "regression",
+        "triage"
+      ],
+      "triggers": [
+        "this test started failing",
+        "find the regression",
+        "what broke this"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/testing/regression-triage/SKILL.md"
+    },
+    {
+      "name": "unit-test-generation",
+      "description": "Generate focused unit tests for a function or module when new code needs coverage or existing tests miss important behaviour.",
+      "category": "testing",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "unit-tests",
+        "coverage"
+      ],
+      "triggers": [
+        "write unit tests",
+        "add tests for this function",
+        "improve test coverage"
+      ],
+      "sections": [
+        "Inputs",
+        "Output format",
+        "Pitfalls",
+        "Quality checks",
+        "When to use",
+        "Workflow"
+      ],
+      "path": "skills/testing/unit-test-generation/SKILL.md"
+    }
+  ]
+}

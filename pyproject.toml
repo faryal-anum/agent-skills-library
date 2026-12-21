@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-skills-library"
+version = "1.0.0"
+description = "A curated library of reusable agent skills with a dependency-free Python catalog, search, validator, and recommender."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Faryal Anum" }]
+keywords = ["agent-skills", "ai-agents", "developer-tools", "catalog"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+skills-library = "skills_library.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
